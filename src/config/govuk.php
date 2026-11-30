@@ -33,6 +33,8 @@ return [
         'route' => null,
     ],
 
+    'footer' => 'govuk::layout.footer',
+
     'languages' => [
         'list' => [],
         'route' => null,
