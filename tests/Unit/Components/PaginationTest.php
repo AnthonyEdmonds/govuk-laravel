@@ -108,7 +108,7 @@ class PaginationTest extends TestCase
         ])
             ->first('nav > ul')
             ->at('li', 1)
-            ->contains('&amp;ctdot;');
+            ->hasClass('govuk-pagination__item--ellipsis');
     }
 
     public function testCreatesSimplePagination(): void

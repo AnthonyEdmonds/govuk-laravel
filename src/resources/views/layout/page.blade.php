@@ -50,6 +50,6 @@
             </main>
         </div>
 
-        @include('govuk::layout.footer')
+        @include(config('govuk.footer'))
     </body>
 </html>

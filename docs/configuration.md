@@ -60,6 +60,10 @@ The page template will not show the feedback component when the `route` is set t
 
 This does not interfere with the [feedback component](../components/feedback.md) itself, which you may use directly.
 
+### Footer
+
+The `footer` key allows you provide the name of the blade which contains your custom footer.
+
 ### Languages
 
 Customise the languages component on the page template, which is presented within the [service navigation](../components/service-navigation.md) component.
