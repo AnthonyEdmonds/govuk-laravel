@@ -30,6 +30,16 @@ You may pass any additional search inputs into the provided slot.
 </x-govuk::search-bar>
 ```
 
+You may also use the search bar input without any form functionality by using the `input.search` component.
+
+```html
+<x-govuk::input.search
+    id="my-search"
+    name="search_term"
+    value="my-term"
+/>
+```
+
 ## Props
 
 | Name      | Type   | Default  | Description |
